@@ -6,6 +6,10 @@ import { BoringVaultAbi } from "./abis/BoringVaultAbi";
 import { RewardManagerAbi } from "./abis/RewardManagerAbi";
 
 export default createConfig({
+  database: {
+		kind: "postgres",
+		connectionString: "postgresql://postgres:password@localhost:5433/ponder",
+	},
   chains: {
     coreTestnet: {
       id: 31337,
@@ -17,26 +21,25 @@ export default createConfig({
     BoringVaultUSDC: {
       chain: "coreTestnet",
       abi: BoringVaultAbi,
-      address: "0xa0c3589e2Eb39170496229c97166C5F29A06840E",
+      address: "0xC9a43158891282A2B1475592D5719c001986Aaec",
       startBlock: 0,
     },
-    BoringVaultUSDT: {
-      chain: "coreTestnet",
-      abi: BoringVaultAbi,
-      address: "0xe950f946A7A176D5Bd82aCea21bC631Ee03286bF",
-      startBlock: 0,
-    },
-    BoringVaultVLTN: {
-      chain : "coreTestnet",
-      abi: BoringVaultAbi,
-      address: "0x3a56df2c519C7b294064d93F0C6059fB642Da5fE",
-      startBlock: 0,
-      
-    },
+    // BoringVaultUSDT: {
+    //   chain: "coreTestnet",
+    //   abi: BoringVaultAbi,
+    //   address: "0x1c85638e118b37167e9298c2268758e058DdfDA0",
+    //   startBlock: 0,
+    // },
+    // BoringVaultVLTN: {
+    //   chain : "coreTestnet",
+    //   abi: BoringVaultAbi,
+    //   address: "0x367761085BF3C12e5DA2Df99AC6E1a824612b8fb",
+    //   startBlock: 0,
+    // },
     RewardManager: {
       chain : "coreTestnet",
       abi: RewardManagerAbi,
-      address: "0xBb5A9Bf5b3E2806d396D69D7bcF5a070cabDAa6B",
+      address: "0x46b142DD1E924FAb83eCc3c08e4D46E82f005e0E",
       startBlock: 0,
     },
   },
